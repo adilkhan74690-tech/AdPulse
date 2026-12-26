@@ -1,5 +1,10 @@
 # AdPulse — AI-Powered UGC Ads Video & Image Generator
 
+<img width="1911" height="867" alt="Screenshot 2026-12-26 160525" src="https://github.com/user-attachments/assets/d8de9675-237a-4974-8268-2c2c8442f1c7" />
+<img width="1917" height="861" alt="Screenshot 2026-12-26 160546" src="https://github.com/user-attachments/assets/40974942-292d-44e2-9107-0b590b581f12" />
+
+
+
 AdPulse is a production-ready, full-stack AI SaaS built on the **PERN stack** (PostgreSQL / Neon, Express.js, React + Vite, Node.js). It enables marketers and founders to generate authentic, creator-style **UGC video ads (3–15s with native audio)** via **Google Gemini Omni 1.2 Flash** (`gemini-omni-1.2-flash`) and photorealistic product creatives with atomic credit billing, asynchronous background processing, cloud media storage, and end-to-end Sentry observability.
 
 ---
